@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a quote | BioExtract</title>
+<meta name="description" content="Request a quote from BioExtract for standardised herbal extracts, carotenoids and nutraceutical ingredients.">
+<meta name="theme-color" content="#0F3D2E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2C8 8 5 15 6 22c1 5 5 8 10 8s9-3 10-8c1-7-2-14-10-20z' fill='%230F3D2E'/%3E%3Cpath d='M8 21h4l2.5-10 2.5 10h1.5l1.5-5 1.5 5h3' stroke='%23F2A516' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="enquiry">
+<div id="chrome-top"></div>
+<main id="main">
+
+  <section class="page-hero">
+    <img data-img="heroMarigold" data-w="1800" data-decorative alt="">
+    <div class="wrap">
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li aria-current="page">Enquiry</li></ol>
+      <h1>Request a quote</h1>
+      <p class="lead">Review the products you've added, tell us the quantity and specification, and our sales team will reply with a quote.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div class="form-card">
+        <h2 class="title title-sm">Your details</h2>
+        <form class="form" data-enquiry-form data-with-basket novalidate>
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="f-name-err"><span class="err" id="f-name-err"></span></div>
+          <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization" required aria-describedby="f-company-err"><span class="err" id="f-company-err"></span></div>
+          <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err"><span class="err" id="f-email-err"></span></div>
+          <div class="field"><label for="f-phone">Phone <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="f-country">Country</label><input id="f-country" name="country" autocomplete="country-name" required aria-describedby="f-country-err"><span class="err" id="f-country-err"></span></div>
+          <div class="field"><label for="f-qty">Quantity <span class="opt">(optional)</span></label>
+            <select id="f-qty" name="quantity"><option value="">Choose a range</option><option>Sample</option><option>Up to 100 kg</option><option>100 kg to 1 MT</option><option>More than 1 MT</option><option>Regular monthly supply</option></select>
+          </div>
+          <div class="field full"><label for="f-msg">Message <span class="opt">(optional)</span></label><textarea id="f-msg" name="message" rows="6" placeholder="Specification, application, delivery location and documents you need"></textarea></div>
+          <div class="form-foot full"><button class="btn btn-green" type="submit">Send enquiry</button><p class="form-status" role="status"></p></div>
+        </form>
+      </div>
+      <aside>
+        <div class="head-row" style="margin-bottom:16px"><h2 class="title title-sm" style="margin:0">Products in this enquiry <span class="count" id="basket-count">0</span></h2></div>
+        <ul class="basket-list" id="basket-list" aria-live="polite"></ul>
+        <a class="link-arrow" href="products.html" style="margin-top:20px">Add more products <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <div class="pd-note" style="margin-top:28px"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Prefer to talk? Call <a data-site="phone" href="tel:+918042633900">+91 80 4263 3900</a> or email <a data-site="sales" href="mailto:sales@bioextract.co.in">sales@bioextract.co.in</a>.</span></div>
+      </aside>
+    </div>
+  </section>
+
+</main>
+<div id="chrome-bottom"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

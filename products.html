@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products | BioExtract</title>
+<meta name="description" content="Browse BioExtract's standardised herbal extracts, carotenoids and nutraceutical ingredients. Filter by range, test method and application.">
+<meta name="theme-color" content="#0F3D2E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2C8 8 5 15 6 22c1 5 5 8 10 8s9-3 10-8c1-7-2-14-10-20z' fill='%230F3D2E'/%3E%3Cpath d='M8 21h4l2.5-10 2.5 10h1.5l1.5-5 1.5 5h3' stroke='%23F2A516' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="products">
+<div id="chrome-top"></div>
+<main id="main">
+
+  <section class="page-hero">
+    <img id="range-img" alt="">
+    <div class="wrap">
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li aria-current="page" id="range-crumb">All products</li></ol>
+      <h1 id="range-title">Our products</h1>
+      <p class="lead" id="range-lead">Standardised ingredients across herbal extracts, carotenoids and nutraceuticals.</p>
+    </div>
+  </section>
+
+  <section class="section-sm" id="catalog">
+    <div class="wrap">
+      <div class="catalog-bar">
+        <div class="toolbar">
+          <div class="tabs" id="catalog-tabs" role="tablist" aria-label="Product range"></div>
+          <div class="filters">
+            <label class="search"><span class="sr-only">Search products</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input id="q" type="search" placeholder="Search name, active or use" autocomplete="off" spellcheck="false">
+            </label>
+            <label><span class="sr-only">Test method</span><select class="select" id="f-method"></select></label>
+            <label><span class="sr-only">Application</span><select class="select" id="f-use"></select></label>
+            <div class="view-toggle" role="group" aria-label="View">
+              <button type="button" data-view="grid" aria-label="Grid view"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></button>
+              <button type="button" data-view="table" aria-label="Table view"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cat-meta"><p id="catalog-desc"></p><p id="catalog-count" aria-live="polite"></p></div>
+      <div id="catalog-results"></div>
+      <div class="empty" id="catalog-empty" hidden></div>
+      <noscript><p>Please enable JavaScript to browse products, or email sales@bioextract.co.in for our product list.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="wrap"><div class="cta reveal"><div class="cta-inner">
+      <div><h2>Can't find what you need?</h2><p>Our R&amp;D team develops new ingredients and custom specifications for customers.</p></div>
+      <a class="btn btn-gold" href="enquiry.html?ask=a%20custom%20ingredient">Discuss a custom ingredient <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+    </div></div></div>
+  </section>
+
+</main>
+<div id="chrome-bottom"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
